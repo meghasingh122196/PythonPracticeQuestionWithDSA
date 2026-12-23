@@ -1,0 +1,15 @@
+# Student Data
+
+print("Hello World")
+name = "Megha" 
+age = 30
+city = "Delhi"
+marks = 80.5
+
+#Display student data
+print("Student Name: ", name)
+print("Student Age: ", age)
+print("Student City: ", city)
+print("Student Marks: ", marks)
+
+
